@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== SÉCURITÉ ===== -->
+    <!-- CSP : aucun script/style inline, aucune connexion réseau sortante, pas d'objets/iframes -->
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'none';
+        script-src 'self';
+        style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+        font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+        img-src 'self' data:;
+        connect-src 'none';
+        object-src 'none';
+        base-uri 'none';
+        form-action 'none';
+        manifest-src 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>JAURES PREGNON Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Outfit:wght@300;400;600;700&display=swap"
+          rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- SRI : vérifiez le hash sur https://cdnjs.com/libraries/font-awesome/6.4.0 -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js" defer></script>
+</head>
+<body>
+
+    <div id="loader" role="status" aria-live="polite">
+        <div class="loader-circle"></div>
+        <p id="loader-text" class="loader-text"
+           data-fr="Bienvenue sur mon profil..."
+           data-en="Welcome to my profile...">Bienvenue sur mon profil...</p>
+    </div>
+
+    <nav aria-label="Navigation principale">
+        <a href="#home" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="#expertise" data-fr="Expertise" data-en="Expertise">Expertise</a>
+        <a href="mailto:jaurespregnon@gmail.com">Contact</a>
+        <button type="button" class="lang-switch" id="langBtn" aria-label="Changer de langue / Switch language">
+            <i class="fas fa-globe" aria-hidden="true"></i> <span>EN</span>
+        </button>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="reveal">
+                <img src="Jaurès P.O.jpeg" alt="Ossoua Jaurès PREGNON" class="profile-img"
+                     width="150" height="150" decoding="async" referrerpolicy="no-referrer">
+
+                <div class="badge-dev"
+                     data-fr="<i class='fas fa-microchip'></i> Étudiant en Sciences Informatiques | Aspirant Spécialiste IT"
+                     data-en="<i class='fas fa-microchip'></i> Computer Science Student | Aspiring IT Specialist">
+                    <i class="fas fa-microchip"></i> Étudiant en Sciences Informatiques | Aspirant Spécialiste IT
+                </div>
+
+                <h1>OSSOUA JAURES<br><span>PREGNON</span></h1>
+
+                <p class="location"
+                   data-fr="<i class='fas fa-map-marker-alt icon-accent'></i> Abidjan, Côte d'Ivoire"
+                   data-en="<i class='fas fa-map-marker-alt icon-accent'></i> Abidjan, Ivory Coast">
+                    <i class="fas fa-map-marker-alt icon-accent"></i> Abidjan, Côte d'Ivoire
+                </p>
+            </div>
+        </section>
+
+        <div class="container" id="expertise">
+            <div class="bento-grid">
+
+                <!-- 1. Bases de données -->
+                <div class="bento-item reveal">
+                    <div>
+                        <h3 data-fr="<i class='fas fa-database'></i> 1. Système de Bases de données"
+                            data-en="<i class='fas fa-database'></i> 1. Database Systems">
+                            <i class="fas fa-database"></i> 1. Système de Bases de données
+                        </h3>
+                        <p data-fr="Administration, requêtage avancé, fouille de données et connaissance de l'architecture physique/logique des SGBD."
+                           data-en="Database administration, advanced querying, data mining, and physical/logical DBMS architecture.">Administration, requêtage avancé, fouille de données et connaissance de l'architecture physique/logique des SGBD.</p>
+                    </div>
+                    <div class="skills-wrap">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Oracle Database</span>
+                        <span class="skill-tag" data-fr="Architecture Oracle Database" data-en="Oracle Database Architecture">Architecture Oracle Database</span>
+                        <span class="skill-tag" data-fr="Data Mining / Fouille" data-en="Data Mining">Data Mining / Fouille</span>
+                    </div>
+                </div>
+
+                <!-- 2. Intégration IA -->
+                <div class="bento-item reveal">
+                    <div>
+                        <h3 data-fr="<i class='fas fa-robot'></i> 2. Intégration IA"
+                            data-en="<i class='fas fa-robot'></i> 2. AI Integration">
+                            <i class="fas fa-robot"></i> 2. Intégration IA
+                        </h3>
+                        <p data-fr="Exploitation des modèles d'IA générative pour le prompt engineering et l'optimisation du cycle de développement."
+                           data-en="Leveraging generative AI models for prompt engineering and development workflow optimization.">Exploitation des modèles d'IA générative pour le prompt engineering et l'optimisation du cycle de développement.</p>
+                    </div>
+                    <div class="skills-wrap">
+                        <span class="skill-tag">Copilot (Google AI)</span>
+                        <span class="skill-tag">Claude (Anthropic AI)</span>
+                    </div>
+                </div>
+
+                <!-- Formation -->
+                <div class="bento-item reveal">
+                    <h3 data-fr="<i class='fas fa-graduation-cap'></i> Formation Académique"
+                        data-en="<i class='fas fa-graduation-cap'></i> Academic Education">
+                        <i class="fas fa-graduation-cap"></i> Formation Académique
+                    </h3>
+                    <p data-fr="<strong>Licence 3 Informatique (en cours)</strong><br>(Mathématiques-Informatique)"
+                       data-en="<strong>Bachelor in Computer Science</strong><br>(Mathematics and Computer Science)"><strong>Licence 3 Informatique (en cours)</strong><br>(Mathématiques-Informatique)</p>
+                </div>
+
+                <!-- Certifications -->
+                <div class="bento-item reveal">
+                    <h3 data-fr="<i class='fas fa-certificate'></i> Certifications IT"
+                        data-en="<i class='fas fa-certificate'></i> IT Certifications">
+                        <i class="fas fa-certificate"></i> Certifications IT
+                    </h3>
+                    <div class="skills-wrap">
+                        <span class="skill-tag">Linux Essentials (Cisco / NDG)</span>
+                        <span class="skill-tag" data-fr="Bases du Matériel Informatique" data-en="Hardware Fundamentals">Bases du Matériel Informatique</span>
+                        <span class="skill-tag" data-fr="Notions fondamentales sur les réseaux" data-en="Networking Fundamentals">Notions fondamentales sur les réseaux</span>
+                        <span class="skill-tag" data-fr="Introduction à la cybersécurité" data-en="Introduction to Cybersecurity">Introduction à la cybersécurité</span>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="bento-item large reveal">
+                    <div class="cta-row">
+                        <div>
+                            <h3 data-fr="<i class='fas fa-handshake'></i> Travaillons ensemble"
+                                data-en="<i class='fas fa-handshake'></i> Let's Work Together">
+                                <i class="fas fa-handshake"></i> Travaillons ensemble
+                            </h3>
+                            <p data-fr="Disponible pour des opportunités d'<strong>emploi</strong> ou de <strong>stage</strong> en technologies de l'information."
+                               data-en="Available for <strong>job</strong> or <strong>internship</strong> opportunities in Information Technology.">Disponible pour des opportunités d'<strong>emploi</strong> ou de <strong>stage</strong> en technologies de l'information.</p>
+                        </div>
+                        <div class="cta-buttons">
+                            <a href="mailto:jaurespregnon@gmail.com" class="btn-main"
+                               data-fr="ME CONTACTER" data-en="CONTACT ME">ME CONTACTER</a>
+                            <a href="cv.pdf.pdf" download="cv.pdf.pdf"
+                               class="btn-main btn-outline" rel="noopener noreferrer"
+                               data-fr="MON CV" data-en="MY CV">MON CV</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p data-fr="© 2026 Carbula, Ossoua Jaurès PREGNON. Tous droits réservés."
+           data-en="© 2026 Carbula, Ossoua Jaurès PREGNON. All rights reserved.">© 2026 Carbula, Ossoua Jaurès PREGNON. Tous droits réservés.</p>
+    </footer>
+
+    <noscript>
+        <style>#loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style>
+    </noscript>
+</body>
+</html>
